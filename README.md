@@ -10,7 +10,7 @@ Since Shopify has deprecated Custom Apps and Private Apps, this node enables you
 - [Operations](#operations)
 - [Credentials](#credentials)
 - [Compatibility](#compatibility)
-- [Usage](#usage)  <!-- delete if not using this section -->
+- [Usage](#usage)
 - [Resources](#resources)
 
 ## Installation
