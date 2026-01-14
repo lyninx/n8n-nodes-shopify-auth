@@ -40,7 +40,7 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 
 ## Compatibility
 
-Tested on n8n `2.3.2`. Feel free to submit an issue if you run in to problems with compatbility.
+Tested on n8n `2.3.2`. Feel free to submit an issue if you run in to problems with compatibility.
 
 ## Usage
 
